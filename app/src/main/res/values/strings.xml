@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RetrofitCRUD</string>
+    <string name="my_notes">My Notes</string>
+    <string name="add_note">Add Note</string>
+    <string name="edit_note">Edit Note</string>
+    <string name="save">Save</string>
+    <string name="update">Update</string>
+    <string name="cancel">Cancel</string>
+    <string name="title">Title</string>
+    <string name="body">Body</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="created">Created!</string>
+    <string name="create_failed">Create failed</string>
+    <string name="deleted">Deleted!</string>
+    <string name="delete_failed">Delete failed</string>
+    <string name="updated">Updated!</string>
+    <string name="update_failed">Update failed</string>
+    <string name="note_list">List of notes</string>
+</resources>
